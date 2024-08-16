@@ -1,0 +1,1 @@
+[https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/3=Setup-Autosplit](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/3=Setup-Autosplit)
