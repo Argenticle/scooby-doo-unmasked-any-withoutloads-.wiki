@@ -1,0 +1,1 @@
+[https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/1=-Download-Guide-for-First%E2%80%90Initial-LiveSplit%E2%80%90AutoSplit%E2%80%90Reference-Images-for-AutoSplit](https://github.com/Argenticle/scooby-doo-unmasked-any-withloads-/wiki/1=-Download-Guide-for-First%E2%80%90Initial-LiveSplit%E2%80%90AutoSplit%E2%80%90Reference-Images-for-AutoSplit)
